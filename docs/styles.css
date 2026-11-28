@@ -25,6 +25,10 @@ main {
   text-align: center;
 }
 
+main:has(#meal-result:not(:empty)) {
+  justify-content: flex-start;
+}
+
 h1 {
   margin: 0;
   font-size: 1.75rem;
@@ -56,11 +60,27 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
-img {
+#meal-result {
   width: min(100%, 24rem);
-  margin-top: 0.5rem;
-  border-radius: 1rem;
-  background: #1b2229;
+}
+
+#meal-result ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+  text-align: left;
+}
+
+#meal-result li + li {
+  margin-top: 0.4rem;
+}
+
+#meal-calories {
+  margin-top: 1rem;
+  max-width: none;
+  font-size: 1.25rem;
+  font-weight: 650;
+  color: #f5f7fa;
+  text-align: center;
 }
 
 .visually-hidden {
