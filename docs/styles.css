@@ -41,6 +41,18 @@ p {
   color: #c5ced6;
 }
 
+#preview {
+  width: 100%;
+  height: auto;
+  max-width: 500px;
+}
+
+@media (max-width: 499px) {
+  #preview {
+    max-width: 327px;
+  }
+}
+
 button {
   appearance: none;
   margin-top: 0.5rem;

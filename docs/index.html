@@ -8,11 +8,11 @@
   </head>
   <body>
     <main>
-      <h1>Open camera</h1>
-      <p>Tap the button to open your phone camera.</p>
+      <h1>Can I eat this?</h1>
+      <p>Take a photo of your meal and get a breakdown of the calories in it.</p>
       <button type="button" id="open-camera">Open camera</button>
       <input id="camera-input" type="file" accept="image/*" capture="environment" class="visually-hidden" />
-      <h1>Captured photo</h1>
+      <h2 id="meal-heading" hidden>Your meal</h2>
       <img id="preview" alt="Captured photo" hidden />
       <div id="meal-result" aria-live="polite"></div>
     </main>

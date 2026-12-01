@@ -13,6 +13,8 @@ export function showCapturedPhoto(preview, file, createObjectURL) {
   preview.src = makeUrl(file);
   preview.hidden = false;
   preview.alt = "Captured photo";
+  const heading = preview.ownerDocument?.getElementById("meal-heading");
+  if (heading) heading.hidden = false;
 }
 
 export function attachPreview(input, preview) {
